@@ -1,15 +1,18 @@
 # Jay R. Kelley
 
-Football analytics. M.S. Applied Data Science (sports analytics) at IU Indianapolis, finishing August 2027. Data analytics coach for a varsity high school program, graduate researcher at the Sports Innovation Institute, and teaching assistant for INFO-H 501 (data science programming).
+Sports analytics, football first. M.S. Applied Data Science (sports analytics) at IU Indianapolis, finishing August 2027. Founder of Halftime Analytics, data analytics coach for a varsity high school program, graduate researcher at the Sports Innovation Institute, teaching assistant for INFO-H 501 (data science programming, Fall 2026), and co-host of the Beyond the Box Score podcast.
 
 I build things coaches can use on a Tuesday: a number that arrives early in the week, fits on one page, and matches the tape.
 
 ## Current work
 
+**[Halftime Analytics](https://halftime-analytics.pages.dev)**
+My sports analytics business for coaching staffs, football first. A staff's own charting becomes a halftime card at the break, a Monday self-scout and opponent tendency reports, plus custom dashboards for any sport. The site has free demo tools for halftime notes, game recaps and graphics.
+
 **[Cut Force: The Combine Trait the Stopwatch Misses](https://github.com/jekelle/cut-force-big-data-bowl-2027)**
 NFL Big Data Bowl 2027, Open Track. A tracking-based measure of how hard a receiver turns at speed. It is a stable trait (reliability 0.59), independent of every timed drill, carries over to NFL routes (r = 0.23), and connects to targets. Public Kaggle notebook with 13 interactive charts and a Cut Force card for all 107 receivers. [Notebook](https://www.kaggle.com/code/jaykelley/cut-force-the-combine-trait-the-stopwatch-misses)
 
-**Win probability, NFL to high school** (TESM-S 501; private repository, available on request)
+**Win probability, NFL to high school** (TESM-S 501, private repository, available on request)
 Upgrading a logistic win probability model with a score-by-time spline interaction (18% lower Brier in the last five minutes of one-score games), then testing whether the game-state logic survives on real high school play-by-play across 1,949 team-level plays and ten offenses. The NFL curve transfers. The team's level does not. The repository is private because the data describes a high school program.
 
 **Westfield Shamrocks analytics dashboard** (private, available on request)
@@ -26,15 +29,22 @@ Five days of marimo notebooks for high school students at IU Indianapolis, co-fa
 
 ## Research
 
-- Tournament Success Factor: does Indiana's reclassification rule punish success? (with Dr. David Pierce)
-  
+- **Tournament Success Factor and IHSAA reclassification.** Does Indiana's reclassification rule punish success, and how does it compare with other states' rules? Accepted to present at ASMA 2027 (Louisville). Sole author, with Dr. David Pierce as advisor.
+- **Predictable Blowouts.** What two seasons of hand-charted data say about scheduling in Indiana high school football, with Dr. David Pierce.
+- **NFL models at lower levels.** Testing whether NFL-derived EPA and win probability models hold at the college and high school levels (Sports Innovation Institute, Dr. Liz Wanless).
+- **Football Analytics Symposium (FAST), Texas A&M, November 2026.** Poster on high school football analytics.
+
+## Beyond the Box Score
+
+A sports analytics podcast I co-host with Guyon Ganchi: real sports conversation plus research explained for everyday fans. On Apple Podcasts, Spotify and YouTube. Episode 1 went live November 6, 2026.
+
 
 ## Tools
 
-R (nflfastR, tidyverse, splines), Python (pandas, PyMC, statsmodels, Plotly), React, Tableau, Hudl.
+R (nflfastR, tidyverse, splines), Python (pandas, PyMC, statsmodels, Plotly Dash), SQL (MySQL 8), React, Tableau, Hudl, Git and GitHub.
 
 ## Elsewhere
 
-jekelle@iu.edu · [LinkedIn](https://www.linkedin.com/in/jay-r-k-b7a0a0164/) · [Kaggle](https://www.kaggle.com/jaykelley)
+[LinkedIn](https://www.linkedin.com/in/jay-r-k-b7a0a0164/) · [Kaggle](https://www.kaggle.com/jaykelley) · [Halftime Analytics](https://halftime-analytics.pages.dev)
 
 *Coursework repositories from INFO-H 501 and INFO-H 517 are kept here as a record of the program.*
