@@ -25,7 +25,7 @@ Five days of marimo notebooks for high school students at IU Indianapolis, co-fa
 
 - **Phase I to III: Cut Force.** Proposal, research brief and professional summary for the Big Data Bowl entry above. [Research brief (PDF)](https://github.com/jekelle/cut-force-big-data-bowl-2027/blob/main/docs/Kelley_CutForce_Research_Brief.pdf) · [One-page summary (PDF)](https://github.com/jekelle/cut-force-big-data-bowl-2027/blob/main/docs/Kelley_CutForce_OnePage_Summary.pdf) · [Interactive companion page](https://github.com/jekelle/cut-force-big-data-bowl-2027/blob/main/docs/cutforce_companion.html)
 - **Sprint Challenge 3: win probability.** Paper, R code and video reviewing nflfastR's model through CRISP-DM, then the NFL-to-high-school transfer test above (private repository).
-- **Weekly labs.** R and Python work in nflfastR, tidyverse, pandas and statsmodels: expected points, win probability, completion probability, Bayesian shrinkage and model evaluation.
+- **[Weekly labs](https://github.com/jekelle/tesm-s501-sports-analytics-labs).** R work in nflverse, tidyverse and R Markdown: a Colts 2025 opener data audit, an NFL win probability model, and a ticket renewal random forest.
 
 ## Research
 
